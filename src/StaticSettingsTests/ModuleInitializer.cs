@@ -13,4 +13,8 @@ public static class ModuleInitializer
     }
 
     #endregion
+
+    [ModuleInitializer]
+    public static void InitOther() =>
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
 }

@@ -14,6 +14,7 @@
     [ModuleInitializer]
     public static void InitOther()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         QuestPDF.Settings.License = LicenseType.Community;
         VerifierSettings.InitializePlugins();
     }
