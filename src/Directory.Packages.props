@@ -5,8 +5,8 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="MarkdownSnippets.MsBuild" Version="31.0.0" />
-    <PackageVersion Include="Polyfill" Version="12.1.0" />
-    <PackageVersion Include="ProjectDefaults" Version="1.0.195" />
+    <PackageVersion Include="Polyfill" Version="12.2.0" />
+    <PackageVersion Include="ProjectDefaults" Version="1.0.196" />
     <PackageVersion Include="DeterministicPdf" Version="2.4.0" />
     <PackageVersion Include="QuestPDF" Version="2026.9.2" />
     <PackageVersion Include="Sbom" Version="1.0.0" />
